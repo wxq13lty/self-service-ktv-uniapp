@@ -1,0 +1,1 @@
+export const DEFAULT_AVATAR = 'https://img.js.design/assets/img/647327676bd57be525ac8e80.png'

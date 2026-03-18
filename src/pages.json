@@ -1,0 +1,525 @@
+{
+	"pages": [
+		{
+			"path": "pages/home/index",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/admin/index",
+			"style": {
+				"navigationBarTitleText": "管理端首页",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/my/index",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/article/index",
+			"style": {
+				"navigationBarTitleText": "富文本展示页面"
+			}
+		},
+		{
+			"path": "pages/login/index",
+			"style": {
+				"navigationBarTitleText": "登录"
+			}
+		},
+		{
+			"path": "pages/launcher/index",
+			"style": {
+				"navigationBarTitleText": "启动页"
+			}
+		},
+		{
+			"path": "pages/my/goodsAccess/goodsAccess",
+			"style": {
+				"navigationBarTitleText": "商品存取",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/my/myOrder/myOrder",
+			"style": {
+				"navigationBarTitleText": "我的订单",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/my/InvoiceRecords/InvoiceRecords",
+			"style": {
+				"navigationBarTitleText": "开票记录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/my/invoiceHeader/invoiceHeader",
+			"style": {
+				"navigationBarTitleText": "发票抬头",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/my/frequentlyQuestions/frequentlyQuestions",
+			"style": {
+				"navigationBarTitleText": "常见问题",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/my/aboutBrand/aboutBrand",
+			"style": {
+				"navigationBarTitleText": "品牌介绍",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/my/collaboration/collaboration",
+			"style": {
+				"navigationBarTitleText": "加入我们",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/my/pointsShop/pointsShop",
+			"style": {
+				"navigationBarTitleText": "积分商城",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/my/usageDetails/usageDetails",
+			"style": {
+				"navigationBarTitleText": "使用明细"
+			}
+		},
+		{
+			"path": "pages/my/myVoucher/myVoucher",
+			"style": {
+				"navigationBarTitleText": "我的卡券",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/my/balanceStatement/balanceStatement",
+			"style": {
+				"navigationBarTitleText": "余额账单",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/my/VipDetails/VipDetails",
+			"style": {
+				"navigationBarTitleText": "会员详情",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/home/store/list/index",
+			"style": {
+				"navigationBarTitleText": "门店列表",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/home/store/index",
+			"style": {
+				"navigationBarTitleText": "门店详情",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/requestSong/index",
+			"style": {
+				"navigationBarTitleText": "手机点歌台",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/requestSong/Playlists/playlists",
+			"style": {
+				"navigationBarTitleText": "歌曲列表"
+			}
+		},
+		{
+			"path": "pages/requestSong/SearchSongs/searchSongs",
+			"style": {
+				"navigationBarTitleText": "搜索歌曲"
+			}
+		},
+		{
+			"path": "pages/requestSong/SearchSingers/searchSingers",
+			"style": {
+				"navigationBarTitleText": "搜索歌星"
+			}
+		},
+		{
+			"path": "pages/requestSong/Playlist/Playlist",
+			"style": {
+				"navigationBarTitleText": "歌单"
+			}
+		},
+		{
+			"path": "pages/requestSong/Recording/recording",
+			"style": {
+				"navigationBarTitleText": "录音"
+			}
+		},
+		{
+			"path": "pages/requestSong/MyCollection/myCollection",
+			"style": {
+				"navigationBarTitleText": "我的收藏"
+			}
+		},
+		{
+			"path": "pages/requestSong/FrequentlySung/frequentlySung",
+			"style": {
+				"navigationBarTitleText": "我常唱的"
+			}
+		},
+		{
+			"path": "pages/requestSong/Singers/singers",
+			"style": {
+				"navigationBarTitleText": "歌星"
+			}
+		},
+		{
+			"path": "pages/requestSong/Interaction/interaction",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "default",
+				"navigationBarTextStyle": "black",
+				"navigationBarBackgroundColor": "#FFF"
+			}
+		},
+		{
+			"path": "pages/home/store/room/PageStoreRoom",
+			"style": {
+				"navigationBarTitleText": "包间详情",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/home/store/xufei/PageXuFei",
+			"style": {
+				"navigationBarTitleText": "续费"
+			}
+		},
+		{
+			"path": "pages/promotion/PagePromotion",
+			"style": {
+				"navigationBarTitleText": "优惠"
+			}
+		},
+		{
+			"path": "pages/order/PageOrderList",
+			"style": {
+				"navigationBarTitleText": "订单列表"
+			}
+		},
+		{
+			"path": "pages/order/goods/PageGoodsOrder",
+			"style": {
+				"navigationBarTitleText": "商品点单"
+			}
+		},
+		{
+			"path": "pages/order/goods/PageGoodsCheckout",
+			"style": {
+				"navigationBarTitleText": "商品结算"
+			}
+		},
+		{
+			"path": "pages/order/PageGoodsOrderList",
+			"style": {
+				"navigationBarTitleText": "商品订单列表"
+			}
+		},
+		{
+			"path": "pages/order/PageGoodsOrderDetails",
+			"style": {
+				"navigationBarTitleText": "商品订单详情"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationStyle": "custom",
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "唛氪KTV",
+		"navigationBarBackgroundColor": "#F4F4F4",
+		"backgroundColor": "#F4F4F4"
+	},
+	"tabBar": {
+		"color": "white",
+		"selectedColor": "white",
+		"backgroundColor": "#F4F4F4",
+		"borderStyle": "white",
+		"list": [
+			{
+				"pagePath": "pages/home/index"
+			},
+			{
+				"pagePath": "pages/promotion/PagePromotion"
+			},
+			{
+				"pagePath": "pages/order/PageOrderList"
+			},
+			{
+				"pagePath": "pages/my/index"
+			},
+			{
+				"pagePath": "pages/requestSong/index"
+			}
+		]
+	},
+	"plugins": {
+		"ttlock-plugin": {
+			"version": "3.1.6",
+			"provider": "wx43d5971c94455481"
+		}
+	},
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			"^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue",
+			"^my-(.*)": "@/components/my-$1/my-$1.vue"
+		}
+	},
+	"subPackages": [
+		{
+			"root": "pagesSub",
+			"pages": [
+				{
+					"path": "merchantPortal/merchantPortal",
+					"style": {
+						"navigationBarTitleText": "商户管理入口",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "merchantPortal/orderCentre/orderCentre",
+					"style": {
+						"navigationBarTitleText": "订单",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "merchantPortal/commencement/commencement",
+					"style": {
+						"navigationBarTitleText": "开台",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "merchantPortal/placeOrderGuests/placeOrderGuests",
+					"style": {
+						"navigationBarTitleText": "待客下单",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "merchantPortal/statisticalData/statisticalData",
+					"style": {
+						"navigationBarTitleText": "统计数据",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "merchantPortal/merchantOrders/merchantOrders",
+					"style": {
+						"navigationBarTitleText": "商户订单",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "merchantPortal/orderDetail/orderDetail",
+					"style": {
+						"navigationBarTitleText": "商户订单详情",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "merchantPortal/Equipment/equipment",
+					"style": {
+						"navigationBarTitleText": "设备管理",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "merchantPortal/Equipment/automation/automation",
+					"style": {
+						"navigationBarTitleText": "自动化规则",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "merchantPortal/My/my",
+					"style": {
+						"navigationBarTitleText": "商户个人中心",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "merchantPortal/My/shopInfoEdit/shopInfoEdit",
+					"style": {
+						"navigationBarTitleText": "门店修改",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "merchantPortal/My/ListVenues/ListVenues",
+					"style": {
+						"navigationBarTitleText": "场地列表",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "merchantPortal/My/AddVenues/AddVenues",
+					"style": {
+						"navigationBarTitleText": "新增场地"
+					}
+				},
+				{
+					"path": "merchantPortal/My/Broadcast/broadcastManagement",
+					"style": {
+						"navigationBarTitleText": "播报管理"
+					}
+				},
+				{
+					"path": "merchantPortal/My/NoticeSettings/NoticeSettings",
+					"style": {
+						"navigationBarTitleText": "公告设置"
+					}
+				},
+				{
+					"path": "merchantPortal/My/StorePositioning/storePositioning",
+					"style": {
+						"navigationBarTitleText": "门店定位",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "merchantPortal/My/GoodsManagement/goodsManagement",
+					"style": {
+						"navigationBarTitleText": "商品管理"
+					}
+				},
+				{
+					"path": "merchantPortal/My/AddGoods/addGoods",
+					"style": {
+						"navigationBarTitleText": "新增商品"
+					}
+				},
+				{
+					"path": "merchantPortal/My/couponManagement/couponManagement",
+					"style": {
+						"navigationBarTitleText": "卡券管理"
+					}
+				},
+				{
+					"path": "merchantPortal/My/PackageManagement/PackageManagement",
+					"style": {
+						"navigationBarTitleText": "套餐管理"
+					}
+				},
+				{
+					"path": "merchantPortal/My/PackageManagement/AddPackage/AddPackage",
+					"style": {
+						"navigationBarTitleText": "新增套餐"
+					}
+				},
+				{
+					"path": "merchantPortal/My/rechargeRules/RechargeRules",
+					"style": {
+						"navigationBarTitleText": "充值规则"
+					}
+				},
+				{
+					"path": "merchantPortal/My/UserManagement/userManagement",
+					"style": {
+						"navigationBarTitleText": "用户管理"
+					}
+				},
+				{
+					"path": "merchantPortal/My/UserManagement/userDetail/userDetail",
+					"style": {
+						"navigationBarTitleText": "用户详情"
+					}
+				},
+				{
+					"path": "merchantPortal/My/VipDiscount/VipDiscount",
+					"style": {
+						"navigationBarTitleText": "VIP折扣管理"
+					}
+				},
+				{
+					"path": "merchantPortal/My/StorageManagement/StorageManagement",
+					"style": {
+						"navigationBarTitleText": "寄存管理"
+					}
+				},
+				{
+					"path": "merchantPortal/My/StorageManagement/AddStorage/AddStorage",
+					"style": {
+						"navigationBarTitleText": "新增寄存"
+					}
+				},
+				{
+					"path": "merchantPortal/My/StorageManagement/RetrieveStorage/RetrieveStorage",
+					"style": {
+						"navigationBarTitleText": "商品取出"
+					}
+				},
+				{
+					"path": "merchantPortal/My/RoleManagement/roleManagement",
+					"style": {
+						"navigationBarTitleText": "角色管理"
+					}
+				},
+				{
+					"path": "merchantPortal/My/EmployeeManagement/employeeManagement",
+					"style": {
+						"navigationBarTitleText": "员工管理"
+					}
+				},
+				{
+					"path": "merchantPortal/My/AccessControl/accessRecords",
+					"style": {
+						"navigationBarTitleText": "门禁记录"
+					}
+				},
+				{
+					"path": "merchantPortal/My/AccessControl/accessBlacklist",
+					"style": {
+						"navigationBarTitleText": "门禁黑名单"
+					}
+				},
+				{
+					"path": "merchantPortal/My/GroupBuyingWriteOff/groupBuyingWriteOff",
+					"style": {
+						"navigationBarTitleText": "团购核销"
+					}
+				},
+				{
+					"path": "merchantPortal/My/CleaningOrder/CleaningOrder",
+					"style": {
+						"navigationBarTitleText": "保洁订单"
+					}
+				},
+				{
+					"path": "merchantPortal/My/GoodsSelect/index",
+					"style": {
+						"navigationBarTitleText": "商品选择"
+					}
+				}
+			]
+		}
+	]
+}
